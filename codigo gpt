@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Casa de las Togas - Tienda & Servicios</title>
+  <meta name="description" content="Paquetes de grados, togas, birretes, anillos, medallas, placas, trofeos, grabados láser, fotografías profesionales y mucho más. La Casa de las Togas - Maturín, Edo Monagas." />
+  <style>
+    :root{--accent:#0b5ed7;--muted:#666}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#222}
+    header{background:linear-gradient(90deg,#0b5ed7, #6fb1ff); color:white; padding:20px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:8px;background:white;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{margin-left:auto}
+    nav a{color:white;margin-left:12px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center;margin-top:28px}
+    .hero h1{margin:0;font-size:28px}
+    .cta{display:inline-block;background:white;color:var(--accent);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:12px}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:20px}
+    .card{border:1px solid #eee;border-radius:10px;padding:12px;background:white}
+    .card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+    .price{color:var(--accent);font-weight:800}
+    footer{background:#111;color:#ddd;padding:24px;margin-top:36px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#f1f5ff;color:#073e8a;font-weight:700}
+    .flex{display:flex;gap:12px;align-items:center}
+    .whatsapp{background:#25D366;color:white;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    .social a{display:inline-block;margin-right:8px;color:white}
+    .video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .map{border-radius:8px;overflow:hidden;border:1px solid #e6e6e6}
+    .search{padding:10px;border-radius:10px;border:1px solid #ddd;width:100%}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}.brand{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <div class="logo">LC</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">La Casa de las Togas C.A.</div>
+          <div style="font-size:12px;opacity:.9">Servicios integrales para ceremonias de grado y productos personalizados</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#productos">Productos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#videos">Videos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Todo para tu ceremonia de grado y artículos personalizados — Maturín</h1>
+        <p style="color:var(--muted);margin-top:8px">Togas, birretes, anillos, medallas, placas acrílicas, trofeos, grabados láser, sesiones fotográficas y paquetes completos de graduación 2025.</p>
+        <div style="margin-top:14px">
+          <a class="cta" href="#productos">Explorar paquetes</a>
+          <a class="whatsapp" style="margin-left:12px" href="https://wa.me/584141762221" target="_blank">WhatsApp: +58 414 7622212</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <strong>Dirección:</strong> AV. BOLIVAR CON CALLE BOMBONA EDF. FIORELLA PISO 1 LOCAL 2, Maturín, Edo Monagas
+        </div>
+      </div>
+
+      <aside style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(10,20,40,.04)">
+        <div style="font-weight:800">Promos destacadas 2025</div>
+        <ul style="margin:8px 0 0 16px;color:var(--muted)">
+          <li>Paquete Básico Preescolar: toga + birrete + foto carnet</li>
+          <li>Pack Premium Secundaria: toga, anillo, medalla 5 puntas con logo</li>
+          <li>Fotografía profesional + álbum y diplomas fotográficos</li>
+        </ul>
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">Somos friendly en todos los sentidos — atención personalizada y productos duraderos.</div>
+      </aside>
+    </section>
+
+    <section id="productos" style="margin-top:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2>Productos destacados</h2>
+        <input class="search" placeholder="Buscar producto, ej: medalla, placa, anillo" />
+      </div>
+
+      <div class="card-grid">
+        <!-- Example product cards (user can replace images with provided assets) -->
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Toga+Cl%C3%A1sica" alt="Toga clásica" />
+          <div style="margin-top:8px;font-weight:700">Toga clásica - Alquiler / Venta</div>
+          <div style="font-size:13px;color:var(--muted)">Disponibles todos los talles. Personalización con escudo.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $12</div>
+            <button onclick="addToCart('Toga clásica',12)">Agregar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Anillo+de+graduaci%C3%B3n" alt="Anillo" />
+          <div style="margin-top:8px;font-weight:700">Anillo de graduación personalizado</div>
+          <div style="font-size:13px;color:var(--muted)">Grabado láser con nombre y fecha.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $45</div>
+            <button onclick="addToCart('Anillo de graduación',45)">Agregar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Medallas+%285+Puntas%29" alt="Medalla" />
+          <div style="margin-top:8px;font-weight:700">Medalla metálica 5 puntas con logo</div>
+          <div style="font-size:13px;color:var(--muted)">Incluye cinta con sublimación a todo color.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $6</div>
+            <button onclick="addToCart('Medalla 5 puntas',6)">Agregar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Placas+Acr%C3%ADlicas" alt="Placa" />
+          <div style="margin-top:8px;font-weight:700">Placas acrílicas personalizadas</div>
+          <div style="font-size:13px;color:var(--muted)">Colores resistentes, grabados y cortes especiales.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $18</div>
+            <button onclick="addToCart('Placa acrílica',18)">Agregar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Llaveros+Personalizados" alt="Llaveros" />
+          <div style="margin-top:8px;font-weight:700">Llaveros acrílicos / MDF personalizados</div>
+          <div style="font-size:13px;color:var(--muted)">Diseños únicos por encargo.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $2</div>
+            <button onclick="addToCart('Llaveros personalizados',2)">Agregar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/500x300?text=Sesiones+Fotogr%C3%A1ficas" alt="Fotos" />
+          <div style="margin-top:8px;font-weight:700">Sesión fotográfica profesional</div>
+          <div style="font-size:13px;color:var(--muted)">Cobertura de acto, fotos carnet, álbumes y edición.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <div class="price">Desde $80</div>
+            <button onclick="addToCart('Sesión fotográfica',80)">Agregar</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+        <a class="cta" href="#servicios">Ver todos los servicios</a>
+        <a class="whatsapp" href="https://wa.me/584249500497" target="_blank">WhatsApp: +58 424 9500497</a>
+      </div>
+    </section>
+
+    <section id="servicios" style="margin-top:36px">
+      <h2>Servicios</h2>
+      <p style="color:var(--muted)">Ofrecemos un portafolio amplio — a continuación algunos servicios clave:</p>
+      <ul>
+        <li>Paquetes completos de grado (promos económicos, packs Preescolar a Universitario)</li>
+        <li>Diseño gráfico y publicidad</li>
+        <li>Grabados láser en metal, acrílico, madera y PVC</li>
+        <li>Elaboración de trofeos personalizados, placas, medallones y pins</li>
+        <li>Estolas sublimadas full color para preescolar y primaria</li>
+        <li>Alquiler y préstamo de togas y birretes, ceremonias y firmas de actas</li>
+        <li>Productos promocionales: termos, tazas, lamparas acrílicas, viseras, bolsas y portarretratos</li>
+        <li>Impresión de diplomas en papel fotográfico, folders para graduaciones 2025</li>
+      </ul>
+    </section>
+
+    <section id="videos" style="margin-top:36px">
+      <h2>Videos & Fotos</h2>
+      <p style="color:var(--muted)">Los siguientes reels y publicaciones están en nuestro Instagram — enlaces directos:</p>
+      <div class="video-grid">
+        <a href="https://www.instagram.com/reel/DLnO7enOvIk/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 1</a>
+        <a href="https://www.instagram.com/reel/DHbXgkpOh_G/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 2</a>
+        <a href="https://www.instagram.com/reel/DIC3IZGNtqD/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 3</a>
+        <a href="https://www.instagram.com/p/DEl-aMmOssB/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Post 1</a>
+        <a href="https://www.instagram.com/reel/C4WQfNjgvfz/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 4</a>
+        <a href="https://www.instagram.com/reel/C3NppxxAymT/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 5</a>
+        <a href="https://www.instagram.com/reel/DJXsa0BN26D/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Reel 6</a>
+      </div>
+
+      <h3 style="margin-top:14px">Galería (enlaces a publicaciones)</h3>
+      <div class="video-grid">
+        <a href="https://www.instagram.com/p/DGi5BthOsAl/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 1</a>
+        <a href="https://www.instagram.com/p/DEl_evpuwsH/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 2</a>
+        <a href="https://www.instagram.com/p/DEl-aMmOssB/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 3</a>
+        <a href="https://www.instagram.com/p/DEl9eLrOPMC/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 4</a>
+        <a href="https://www.instagram.com/p/DEl6bvNtzPR/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 5</a>
+        <a href="https://www.instagram.com/p/DEkm-v_uvlD/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 6</a>
+        <a href="https://www.instagram.com/p/DEklDh1ukCt/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 7</a>
+        <a href="https://www.instagram.com/p/DEiwlKhylbk/?igsh=YzljYTk1ODg3Zg==" target="_blank" class="card">Foto 8</a>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:36px;display:grid;grid-template-columns:1fr 320px;gap:18px">
+      <div>
+        <h2>Contacto y redes</h2>
+        <p><strong>Teléfonos / WhatsApp:</strong></p>
+        <ul>
+          <li><a class="whatsapp" href="https://wa.me/584141762221" target="_blank">+58 414 7622212</a></li>
+          <li><a class="whatsapp" href="https://wa.me/584249500497" target="_blank">+58 424 9500497</a></li>
+          <li><a class="whatsapp" href="https://wa.me/584125274607" target="_blank">+58 412 5274607</a></li>
+        </ul>
+
+        <p><strong>Redes sociales:</strong></p>
+        <div class="social">
+          <a href="https://instagram.com/lacasadelastogasmonagas" target="_blank">Instagram: @lacasadelastogasmonagas</a> ·
+          <a href="https://facebook.com/lacasadelastogas" target="_blank">Facebook: la casa de las togas</a> ·
+          <a href="https://twitter.com/casadelastogas" target="_blank">Twitter: @casadelastogas</a> ·
+          <a href="https://tiktok.com/@lacasadelastogas" target="_blank">TikTok: @lacasadelastogas</a>
+        </div>
+
+        <p style="margin-top:12px"><strong>Presidente:</strong> Luis Navas</p>
+
+        <h3 style="margin-top:18px">Formulario rápido</h3>
+        <form onsubmit="event.preventDefault();enviarMensaje();" style="display:flex;flex-direction:column;gap:8px">
+          <input id="name" placeholder="Nombre" required />
+          <input id="email" placeholder="Email" />
+          <textarea id="msg" placeholder="Cuéntanos tu pedido" rows="4"></textarea>
+          <button class="cta" type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+
+      <aside>
+        <div class="map">
+          <!-- Placeholder map - replace with Google Maps iframe if desired -->
+          <div style="padding:16px;background:#f7f9fc">
+            <strong>Ubicación:</strong>
+            <div>AV. BOLIVAR CON CALLE BOMBONA EDF. FIORELLA PISO 1 LOCAL 2<br/>Maturín, Edo Monagas</div>
+            <div style="margin-top:8px;color:var(--muted)">Horario: Lun-Vie 9:00 - 18:00 · Sáb 9:00 - 13:00</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div style="font-weight:800">Chatbot</div>
+          <pre style="font-size:12px;background:#0b1220;color:#fff;padding:8px;border-radius:8px;overflow:auto">&lt;guión tipo="módulo"&gt; importar { crear chat } de 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+crear chat({
+	webhookUrl: 'http://localhost:5678/webhook/4b1cbcc2-7225-48fb-9714-f0976ef2d2f8/chat'
+});
+&lt;/guión&gt;</pre>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2>Carrito</h2>
+      <div id="cartArea">Tu carrito está vacío.</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <div style="font-weight:800">La Casa de las Togas C.A.</div>
+        <div style="font-size:13px;color:#999">AV. BOLIVAR CON CALLE BOMBONA, EDIF. FIORELLA PISO 1 LOCAL 2 — Maturín, Edo Monagas</div>
+      </div>
+      <div style="text-align:right">
+        <div>Tel: +58 414 7622212 · +58 424 9500497 · +58 412 5274607</div>
+        <div style="margin-top:8px;color:#999">© La Casa de las Togas C.A. — Paquetes de grados & productos personalizados</div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    // Simple cart logic (localStorage)
+    function addToCart(name, price){
+      const cart = JSON.parse(localStorage.getItem('lc_cart')||'[]');
+      cart.push({name,price,qty:1});
+      localStorage.setItem('lc_cart',JSON.stringify(cart));
+      renderCart();
+      alert(name + ' añadido al carrito');
+    }
+    function renderCart(){
+      const cart = JSON.parse(localStorage.getItem('lc_cart')||'[]');
+      const area = document.getElementById('cartArea');
+      if(!cart.length){ area.innerHTML = 'Tu carrito está vacío.'; return }
+      let html = '<ul style="padding-left:18px">';
+      let total=0;
+      cart.forEach((it,i)=>{ html += `<li>${it.name} — $${it.price} <button onclick="removeItem(${i})">Eliminar</button></li>`; total+=it.price; });
+      html += '</ul><div style="margin-top:8px;font-weight:800">Total: $'+total+'</div><div style="margin-top:8px"><button onclick="checkout()">Pagar / Enviar pedido</button></div>';
+      area.innerHTML = html;
+    }
+    function removeItem(idx){ const cart = JSON.parse(localStorage.getItem('lc_cart')||'[]'); cart.splice(idx,1); localStorage.setItem('lc_cart',JSON.stringify(cart)); renderCart(); }
+    function checkout(){ const cart = JSON.parse(localStorage.getItem('lc_cart')||'[]'); if(!cart.length) return alert('Carrito vacío'); window.location.href = 'mailto:ventas@lacasadelastogas.com?subject=Pedido%20en%20tienda&body=' + encodeURIComponent(JSON.stringify(cart,null,2)); }
+    function enviarMensaje(){ const n=document.getElementById('name').value; const e=document.getElementById('email').value; const m=document.getElementById('msg').value; if(!n){alert('Indica tu nombre');return;} window.open('https://wa.me/584141762221?text=' + encodeURIComponent('Hola, soy: '+n+' - '+(e||'')+' - '+m)); }
+    renderCart();
+  </script>
+
+</body>
+</html>
